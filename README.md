@@ -18,8 +18,8 @@ The application uses Google's OAuth 2.0 authentication to authorize access to Go
 
 This project does not independently collect, sell, or distribute personal information.
 
-- [Privacy Policy](https://YOUR-USERNAME.github.io/rclone-drive/privacy.html)
-- [Terms of Service](https://YOUR-USERNAME.github.io/rclone-drive/terms.html)
+- [Privacy Policy](https://paawankataria.github.io/rclone-drive/privacy.html)
+- [Terms of Service](https://paawankataria.github.io/rclone-drive/terms.html)
 
 ## Technologies
 
